@@ -1,35 +1,77 @@
-# Olá, eu sou o Juan Carlos 👋
+<div align="center">
 
-Analista de Suporte Técnico N2 Sênior em Brasília/DF, formado em Análise e Desenvolvimento de Sistemas e em transição para desenvolvimento, infraestrutura e cibersegurança.
+# Juan Carlos Loiola Pereira de Oliveira
 
-Minha base vem do suporte e de redes: atendimento N1/N2, monitoramento, Windows/Linux e Microsoft 365. Agora estou transformando essa experiência em código, com projetos de estudo voltados a automação de suporte, inventário de endpoints e diagnóstico de rede.
+**Analista de Suporte Técnico N2 Sênior · Brasília/DF**
 
-## Tecnologias
+Suporte e redes na prática, código como evolução: automação para suporte,
+diagnóstico de rede e fundamentos de cibersegurança defensiva (Blue Team/SOC).
 
-- **Linguagens:** Java, C# e Python
-- **Banco de dados:** SQL e PostgreSQL (conhecimento básico)
-- **Infraestrutura e suporte:** Windows, Linux, redes, Microsoft 365 e Intune (estudos)
-- **Ferramentas e práticas:** Git/GitHub, Excel avançado, ITIL 4 Foundation
-- **Em estudo:** APIs REST, Docker e fundamentos de cibersegurança (Blue Team/SOC)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-juan--carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-carlos-8578252b3)
+[![GitHub](https://img.shields.io/badge/GitHub-juanloiola-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanloiola)
 
-## Projetos em destaque
+</div>
 
-| Projeto | O que faz | Stack |
+## Sobre mim
+
+- 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas** — Universidade Católica de Brasília
+- 🛠️ Experiência com suporte **N1/N2**, monitoramento de redes, Windows/Linux e Microsoft 365
+- 🔐 Em transição para **desenvolvimento, infraestrutura e cibersegurança**, com foco em Blue Team/SOC
+- 📚 Estudando Microsoft 365/Intune, APIs REST, Docker e fundamentos de segurança defensiva
+- 🌎 Aberto a oportunidades **remotas** ou em Brasília/DF
+
+## Stack
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white)
+
+</div>
+
+> Java, C# e Python são meu conhecimento de desenvolvimento; SQL/PostgreSQL,
+> APIs REST e Docker estão em nível básico, em evolução — sem inflar o currículo.
+
+## Projetos
+
+Projetos de estudo construídos a partir de problemas reais de suporte, redes e
+segurança. Cada repositório explica o problema, como executar e o que pratiquei.
+
+### Suporte e automação
+
+| Projeto | Descrição | Stack |
 |---|---|---|
-| [helpdesk-insights-python](https://github.com/juanloiola/helpdesk-insights-python) | Analisa chamados em CSV e gera relatório de categorias, prioridades e SLA | Python |
-| [endpoint-inventory-java](https://github.com/juanloiola/endpoint-inventory-java) | Inventário de dispositivos com cadastro, busca e persistência em CSV | Java |
-| [network-health-check-csharp](https://github.com/juanloiola/network-health-check-csharp) | Verifica DNS, ping e portas TCP de hosts e registra o resultado | C# / .NET |
+| [helpdesk-insights-python](https://github.com/juanloiola/helpdesk-insights-python) | Análise de chamados em CSV: volume, tempo médio e SLA | Python |
+| [endpoint-inventory-java](https://github.com/juanloiola/endpoint-inventory-java) | Inventário de dispositivos com busca e persistência em CSV | Java |
 
-> São projetos de estudo, construídos para praticar e demonstrar evolução. Cada repositório explica o problema, como executar e o que aprendi.
+### Redes
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [network-health-check-csharp](https://github.com/juanloiola/network-health-check-csharp) | Diagnóstico de DNS, ping e portas TCP com relatório CSV | C# / .NET |
+| [subnet-planner-java](https://github.com/juanloiola/subnet-planner-java) | Calculadora de sub-rede IPv4/CIDR | Java |
+
+### Cibersegurança defensiva
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [soc-log-analyzer-python](https://github.com/juanloiola/soc-log-analyzer-python) | Detecção de força bruta em logs de autenticação | Python |
+| [tls-certificate-checker-csharp](https://github.com/juanloiola/tls-certificate-checker-csharp) | Verificação de validade de certificados TLS | C# / .NET |
 
 ## Formação e certificações
 
-- Tecnólogo em Análise e Desenvolvimento de Sistemas — Universidade Católica de Brasília
-- ITIL 4 Foundation — PeopleCert
-- HDI DAST
-- Administrador de Banco de Dados — SENAI
+- **ITIL 4 Foundation** — PeopleCert
+- **HDI DAST**
+- **Administrador de Banco de Dados** — SENAI
+- **Análise e Desenvolvimento de Sistemas** — Universidade Católica de Brasília
 
 ## Contato
 
 - LinkedIn: [linkedin.com/in/juan-carlos-8578252b3](https://www.linkedin.com/in/juan-carlos-8578252b3)
-- Localização: Brasília, DF — aberto a oportunidades remotas
+- Localização: Brasília, DF
