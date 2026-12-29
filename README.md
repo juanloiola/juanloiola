@@ -16,7 +16,7 @@ diagnóstico de rede e fundamentos de cibersegurança defensiva (Blue Team/SOC).
 > **EN:** Senior IT Support Analyst (N2) based in Brasília, Brazil, moving into
 > software development, infrastructure and defensive cybersecurity (Blue
 > Team/SOC). I build study projects in Java, C# and Python around support
-> automation, network diagnostics and security fundamentals. Open to remote
+> automation, network diagnostics and security fundamentals. Open to on-site, hybrid and remote
 > opportunities.
 
 ## Sobre mim
@@ -25,7 +25,7 @@ diagnóstico de rede e fundamentos de cibersegurança defensiva (Blue Team/SOC).
 - 🛠️ Experiência com suporte **N1/N2**, monitoramento de redes, Windows/Linux e Microsoft 365
 - 🔐 Em transição para **desenvolvimento, infraestrutura e cibersegurança**, com foco em Blue Team/SOC
 - 📚 Estudando Microsoft 365/Intune, APIs REST, Docker e fundamentos de segurança defensiva
-- 🌎 Aberto a oportunidades **remotas** ou em Brasília/DF
+- 🌎 Aberto a oportunidades **presenciais, híbridas e remotas** (Brasília/DF ou remoto)
 
 ## Stack
 
