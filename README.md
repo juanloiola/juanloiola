@@ -9,6 +9,7 @@ diagnóstico de rede e fundamentos de cibersegurança defensiva (Blue Team/SOC).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-juan--carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-carlos-8578252b3)
 [![GitHub](https://img.shields.io/badge/GitHub-juanloiola-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanloiola)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-juanloiola.github.io-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://juanloiola.github.io)
 
 </div>
 
